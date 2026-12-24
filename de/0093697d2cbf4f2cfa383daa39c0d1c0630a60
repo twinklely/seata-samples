@@ -1,0 +1,20 @@
+seata-samples-at/seata-samples-account/src/main/java/com/twinklely/seata/samples/at/account/ATAccountApplication.java
+  h_20abf1cbb6bcb3 1-15
+seata-samples-at/seata-samples-account/pom.xml
+  h_20abf1cbb6bcb3 50-54,56-61
+pom.xml
+  h_20abf1cbb6bcb3 22,30-38
+seata-samples-at/seata-samples-account/src/main/resources/application.yaml
+  h_20abf1cbb6bcb3 40-41,43-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "de0093697d2cbf4f2cfa383daa39c0d1c0630a60",
+  "prompts": {},
+  "humans": {
+    "h_20abf1cbb6bcb3": {
+      "author": "justin_xiao <justin_xiao@sekorm.com>"
+    }
+  }
+}
