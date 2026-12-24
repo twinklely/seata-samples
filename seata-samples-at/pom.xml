@@ -21,6 +21,9 @@
     <modules>
         <module>seata-samples-api</module>
         <module>seata-samples-account</module>
+        <module>seata-samples-order</module>
+        <module>seata-samples-business</module>
+        <module>seata-samples-stock</module>
     </modules>
 
 

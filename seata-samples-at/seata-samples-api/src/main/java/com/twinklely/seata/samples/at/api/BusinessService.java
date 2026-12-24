@@ -17,27 +17,10 @@
 
 package com.twinklely.seata.samples.at.api;
 
-/**
- * The interface Business service.
- */
+
 public interface BusinessService {
 
-    /**
-     * purchase commit
-     *
-     * @param userId
-     * @param commodityCode
-     * @param orderCount
-     */
     void purchaseCommit(String userId, String commodityCode, int orderCount);
 
-
-    /**
-     * purchase rollback
-     *
-     * @param userId
-     * @param commodityCode
-     * @param orderCount
-     */
     void purchaseRollback(String userId, String commodityCode, int orderCount);
 }

@@ -17,24 +17,9 @@
 
 package com.twinklely.seata.samples.at.api;
 
-/**
- * The interface Stock service.
- */
+
 public interface StockService {
 
-    /**
-     * deduct
-     *
-     * @param commodityCode
-     * @param count
-     */
     void deduct(String commodityCode, int count);
 
-    /**
-     * batch deduct
-     *
-     * @param commodityCode
-     * @param count
-     */
-    void batchDeduct(String commodityCode, int count);
 }

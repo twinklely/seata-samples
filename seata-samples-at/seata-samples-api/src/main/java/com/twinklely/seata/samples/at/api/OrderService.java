@@ -17,18 +17,9 @@
 
 package com.twinklely.seata.samples.at.api;
 
-/**
- * The interface Order service.
- */
+
 public interface OrderService {
-    /**
-     * create order
-     *
-     * @param userId
-     * @param commodityCode
-     * @param orderCount
-     * @return the created order
-     */
+
     Order create(String userId, String commodityCode, int orderCount);
 
 }

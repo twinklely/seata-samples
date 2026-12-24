@@ -17,16 +17,7 @@
 
 package com.twinklely.seata.samples.at.api;
 
-/**
- * The interface Account service.
- */
 public interface AccountService {
 
-    /**
-     * debit
-     *
-     * @param userId
-     * @param money
-     */
     void debit(String userId, int money);
 }
