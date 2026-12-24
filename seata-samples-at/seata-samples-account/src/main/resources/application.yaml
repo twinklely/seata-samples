@@ -35,16 +35,15 @@ seata:
   application-id: ${spring.application.name:}
   tx-service-group: default_tx_group
   service:
-    grouplist:
-      default: ${seata.address:127.0.0.1}:${seata.port:8091}
     vgroup-mapping:
       default_tx_group: default
+#    grouplist:
+#      default: ${seata.address:127.0.0.1}:${seata.port:8091}
   registry:
-    type: file
+    type: zk
+    zk:
+      server-addr: 172.16.2.90:2181
   config:
     type: file
-  client:
-    http:
-      interceptor-enabled: true
 
 

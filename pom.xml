@@ -19,12 +19,22 @@
         <dubbo-version>3.2.10</dubbo-version>
         <mybatis-plus-version>3.5.9</mybatis-plus-version>
         <mysql-connector-java-version>8.0.33</mysql-connector-java-version>
-        <seata-spring-boot-version>2.6.0</seata-spring-boot-version>
+        <seata-spring-boot-version>2.5.0</seata-spring-boot-version>
     </properties>
 
     <modules>
         <module>seata-samples-at</module>
     </modules>
+
+
+    <dependencies>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-actuator</artifactId>
+        </dependency>
+
+    </dependencies>
 
 
     <dependencyManagement>

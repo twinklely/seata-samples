@@ -6,10 +6,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @EnableDubbo
 @SpringBootApplication
-public class AtAccountApplication {
+public class ATAccountApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(AtAccountApplication.class, args);
+        SpringApplication.run(ATAccountApplication.class, args);
     }
 
 }
