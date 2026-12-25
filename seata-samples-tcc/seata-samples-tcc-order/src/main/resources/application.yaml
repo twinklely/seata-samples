@@ -13,7 +13,7 @@ dubbo:
     port: 21002
     name: dubbo
   registry:
-    address: zookeeper://172.16.20.9:2181
+    address: zookeeper://${zk.addr:127.0.0.1:2181}
 
 
 seata:
@@ -25,6 +25,6 @@ seata:
   registry:
     type: zk
     zk:
-      server-addr: 172.16.20.9:2181
+      server-addr: ${zk.addr:127.0.0.1:2181}
   config:
     type: file

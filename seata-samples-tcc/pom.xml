@@ -18,6 +18,8 @@
 
     <modules>
         <module>seata-samples-tcc-account</module>
+        <module>seata-samples-tcc-business</module>
+        <module>seata-samples-tcc-order</module>
     </modules>
 
     <dependencyManagement>
