@@ -83,7 +83,7 @@
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <version>${spring-boot-version}</version>
                 <configuration>
-                    <mainClass>com.twinklely.seata.samples.xa.stock.ATStockApplication</mainClass>
+                    <mainClass>com.twinklely.seata.samples.xa.stock.XAStockApplication</mainClass>
                     <skip>true</skip>
                 </configuration>
                 <executions>
