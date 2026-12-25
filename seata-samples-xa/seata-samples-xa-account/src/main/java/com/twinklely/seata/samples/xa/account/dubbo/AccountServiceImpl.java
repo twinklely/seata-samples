@@ -1,7 +1,7 @@
 package com.twinklely.seata.samples.xa.account.dubbo;
 
 import com.twinklely.seata.samples.xa.account.mapper.AccountMapper;
-import com.twinklely.seata.samples.at.api.AccountService;
+import com.twinklely.seata.samples.xa.api.AccountService;
 import org.apache.dubbo.config.annotation.DubboService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

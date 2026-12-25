@@ -78,7 +78,7 @@
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <version>${spring-boot-version}</version>
                 <configuration>
-                    <mainClass>com.example.seata.samples.xa.order.ATOrderApplication</mainClass>
+                    <mainClass>com.twinklely.seata.samples.at.order.ATOrderApplication</mainClass>
                     <skip>true</skip>
                 </configuration>
                 <executions>

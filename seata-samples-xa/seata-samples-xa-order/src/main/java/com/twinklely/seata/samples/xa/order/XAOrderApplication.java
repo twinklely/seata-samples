@@ -1,4 +1,4 @@
-package com.example.seata.samples.xa.order;
+package com.twinklely.seata.samples.xa.order;
 
 import org.apache.dubbo.config.spring.context.annotation.EnableDubbo;
 import org.apache.seata.spring.annotation.datasource.EnableAutoDataSourceProxy;

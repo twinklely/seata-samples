@@ -1,6 +1,6 @@
 package com.twinklely.seata.samples.xa.business.web;
 
-import com.twinklely.seata.samples.at.api.BusinessService;
+import com.twinklely.seata.samples.xa.api.BusinessService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;

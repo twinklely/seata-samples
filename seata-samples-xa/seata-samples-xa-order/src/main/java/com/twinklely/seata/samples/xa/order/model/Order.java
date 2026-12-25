@@ -1,4 +1,4 @@
-package com.example.seata.samples.xa.order.model;
+package com.twinklely.seata.samples.xa.order.model;
 
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableId;

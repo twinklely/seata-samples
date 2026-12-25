@@ -1,7 +1,7 @@
 package com.twinklely.seata.samples.xa.business.service;
 
 import com.alibaba.fastjson.JSON;
-import com.twinklely.seata.samples.at.api.*;
+import com.twinklely.seata.samples.xa.api.*;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.dubbo.config.annotation.DubboReference;
 import org.apache.dubbo.config.annotation.DubboService;
