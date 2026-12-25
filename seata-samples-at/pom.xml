@@ -18,18 +18,18 @@
     </properties>
 
     <modules>
-        <module>seata-samples-api</module>
-        <module>seata-samples-account</module>
-        <module>seata-samples-order</module>
-        <module>seata-samples-business</module>
-        <module>seata-samples-stock</module>
+        <module>seata-samples-at-api</module>
+        <module>seata-samples-at-account</module>
+        <module>seata-samples-at-order</module>
+        <module>seata-samples-at-business</module>
+        <module>seata-samples-at-stock</module>
     </modules>
 
     <dependencyManagement>
         <dependencies>
             <dependency>
                 <groupId>com.twinklely</groupId>
-                <artifactId>seata-samples-api</artifactId>
+                <artifactId>seata-samples-at-api</artifactId>
                 <version>${project.version}</version>
             </dependency>
         </dependencies>
