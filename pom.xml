@@ -25,7 +25,7 @@
     <modules>
         <module>seata-samples-at</module>
         <module>seata-samples-tcc</module>
-        <module>seata-samples-tcc/seata-samples-tcc-api</module>
+        <module>seata-samples-xa</module>
     </modules>
 
 

@@ -1,0 +1,16 @@
+package com.example.seata.samples.xa.order;
+
+import org.apache.dubbo.config.spring.context.annotation.EnableDubbo;
+import org.apache.seata.spring.annotation.datasource.EnableAutoDataSourceProxy;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+@EnableDubbo
+@SpringBootApplication
+@EnableAutoDataSourceProxy(dataSourceProxyMode = "XA")
+public class XAOrderApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(XAOrderApplication.class, args);
+    }
+
+}

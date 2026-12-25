@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: seata-samples-xa-business
+
+server:
+  port: 8080
+
+dubbo:
+  application:
+    id: ${spring.application.name}
+    name: ${spring.application.name}
+    qos-enable: false
+    owner: twinklely
+  registry:
+    address: zookeeper://${zk.addr:127.0.0.1:2181}
+  protocol:
+    name: dubbo
+    port: 20002
+
+
+seata:
+  enabled: true
+  application-id: ${spring.application.name:}
+  tx-service-group: default_tx_group
+  service:
+    vgroup-mapping:
+      default_tx_group: seata-cluster
+#    grouplist:
+#      default: ${seata.address:127.0.0.1}:${seata.port:8091}
+  registry:
+    type: zk
+    zk:
+      server-addr: ${zk.addr:127.0.0.1:2181}
+  config:
+    type: file
+

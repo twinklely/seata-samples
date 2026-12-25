@@ -73,7 +73,7 @@
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <version>${spring-boot-version}</version>
                 <configuration>
-                    <mainClass>com.twinklely.seata.samples.business.ATBusinessApplication</mainClass>
+                    <mainClass>com.twinklely.seata.samples.xa.business.ATBusinessApplication</mainClass>
                     <skip>true</skip>
                 </configuration>
                 <executions>
