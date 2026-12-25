@@ -43,7 +43,7 @@ seata:
   tx-service-group: default_tx_group
   service:
     vgroup-mapping:
-      default_tx_group: default
+      default_tx_group: seata-cluster
 #    grouplist:
 #      default: ${seata.address:127.0.0.1}:${seata.port:8091}
   registry:

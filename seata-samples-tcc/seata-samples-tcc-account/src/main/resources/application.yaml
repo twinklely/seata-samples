@@ -18,7 +18,7 @@ seata:
   tx-service-group: default_tx_group
   service:
     vgroup-mapping:
-      default_tx_group: default
+      default_tx_group: seata-cluster
   registry:
     type: zk
     zk:
