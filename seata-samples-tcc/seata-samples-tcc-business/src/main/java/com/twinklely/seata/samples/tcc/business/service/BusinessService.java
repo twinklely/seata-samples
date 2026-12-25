@@ -18,10 +18,10 @@ public class BusinessService {
     @GlobalTransactional
     public void commit(String userId) {
         boolean prepare = accountService.prepare(null, userId, 100);
+        orderService.prepare(null, userId, "STOCK_001", 1, 100);
         if ("10001".equals(userId)) {
             throw new RuntimeException("需要回滚");
         }
-        orderService.prepare(null, userId, "STOCK_001", 1, 100);
     }
 
 
