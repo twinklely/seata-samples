@@ -16,21 +16,24 @@ public class AccountServiceImpl implements AccountService {
     public boolean prepare(BusinessActionContext actionContext,
                            @BusinessActionContextParameter("userId") String userId,
                            @BusinessActionContextParameter("money") Integer money) {
-        log.info("prepare userId={}, money={}", userId, money);
+        log.info("预检查 userId:{}, money:{}", userId, money);
         return "10001".equals(userId);
     }
 
     @Override
     public boolean commit(BusinessActionContext actionContext) {
         Integer money = (Integer) actionContext.getActionContext("money");
-        log.info("commit money={}", money);
+        String userId = (String) actionContext.getActionContext("userId");
+        log.info("提交 userId:{} money:{}", userId, money);
         assert money != null;
         return money.equals(100);
     }
 
     @Override
     public boolean rollback(BusinessActionContext actionContext) {
-        log.info("rollback money={}", actionContext.getActionContext("money"));
+        Integer money = (Integer) actionContext.getActionContext("money");
+        String userId = (String) actionContext.getActionContext("userId");
+        log.info("回滚 userId:{} money:{}", userId, money);
         return true;
     }
 }
