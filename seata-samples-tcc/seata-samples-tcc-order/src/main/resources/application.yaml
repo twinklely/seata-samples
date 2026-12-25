@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: seata-samples-tcc-order
+  main:
+    web-application-type: none
+
+
+dubbo:
+  application:
+    name: ${spring.application.name}
+    qos-enable: false
+  protocol:
+    port: 21002
+    name: dubbo
+  registry:
+    address: zookeeper://172.16.20.9:2181
+
+
+seata:
+  enabled: true
+  tx-service-group: default_tx_group
+  service:
+    vgroup-mapping:
+      default_tx_group: default
+  registry:
+    type: zk
+    zk:
+      server-addr: 172.16.20.9:2181
+  config:
+    type: file
