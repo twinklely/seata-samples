@@ -21,7 +21,7 @@ public class BusinessServiceImpl implements BusinessService {
 
 
     @Override
-    @GlobalTransactional(timeoutMills = 300000, name = "dubbo-samples-seata")
+    @GlobalTransactional(timeoutMills = 300000, name = "dubbo-samples-seata-xa-commit")
     public void purchaseCommit(String userId, String commodityCode, int orderCount) {
         stockService.deduct(commodityCode,orderCount);
         Order order = orderService.create(userId, commodityCode, orderCount);
@@ -30,7 +30,11 @@ public class BusinessServiceImpl implements BusinessService {
     }
 
     @Override
+    @GlobalTransactional(timeoutMills = 300000, name = "dubbo-samples-seata-xa-rollback")
     public void purchaseRollback(String userId, String commodityCode, int orderCount) {
-
+        stockService.deduct(commodityCode,orderCount);
+        Order order = orderService.create(userId, commodityCode, orderCount);
+        log.info(JSON.toJSONString(order));
+        throw new RuntimeException("purchaseRollback.....");
     }
 }

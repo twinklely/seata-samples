@@ -19,4 +19,12 @@ public class BusinessController {
         businessService.purchaseCommit(userId, commodityCode, orderCount);
         return ResponseEntity.ok("success");
     }
+
+    @GetMapping("rollback")
+    public ResponseEntity<String> rollback(@RequestParam(required = false, defaultValue = "ACC_001") String userId,
+                                         @RequestParam(required = false, defaultValue = "STOCK_001") String commodityCode,
+                                         @RequestParam(required = false, defaultValue = "1") int orderCount) {
+        businessService.purchaseRollback(userId, commodityCode, orderCount);
+        return ResponseEntity.ok("success");
+    }
 }
