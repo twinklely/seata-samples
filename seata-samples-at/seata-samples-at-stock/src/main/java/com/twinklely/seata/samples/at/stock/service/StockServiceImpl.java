@@ -1,7 +1,7 @@
-package com.twinklely.seata.samples.xa.stock.service;
+package com.twinklely.seata.samples.at.stock.service;
 
 import com.twinklely.seata.samples.at.api.StockService;
-import com.twinklely.seata.samples.xa.stock.mapper.StockMapper;
+import com.twinklely.seata.samples.at.stock.mapper.StockMapper;
 import org.apache.dubbo.config.annotation.DubboService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

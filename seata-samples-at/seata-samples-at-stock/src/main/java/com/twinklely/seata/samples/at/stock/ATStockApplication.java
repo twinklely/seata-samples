@@ -1,4 +1,4 @@
-package com.twinklely.seata.samples.xa.stock;
+package com.twinklely.seata.samples.at.stock;
 
 import org.apache.dubbo.config.spring.context.annotation.EnableDubbo;
 import org.springframework.boot.SpringApplication;

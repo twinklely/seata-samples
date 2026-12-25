@@ -1,7 +1,7 @@
-package com.twinklely.seata.samples.xa.stock.mapper;
+package com.twinklely.seata.samples.at.stock.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.twinklely.seata.samples.xa.stock.model.Stock;
+import com.twinklely.seata.samples.at.stock.model.Stock;
 import org.apache.ibatis.annotations.Mapper;
 import org.apache.ibatis.annotations.Param;
 import org.apache.ibatis.annotations.Update;
