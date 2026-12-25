@@ -1,7 +1,8 @@
 spring:
   application:
     name: seata-samples-stock
-
+  main:
+    web-application-type: none
 
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
@@ -30,7 +31,7 @@ dubbo:
     qos-enable: false
     owner: twinklely
   registry:
-    address: multicast://224.5.6.7:1234
+    address: zookeeper://172.16.20.9:2181
   protocol:
     name: dubbo
     port: 20004
@@ -48,6 +49,6 @@ seata:
   registry:
     type: zk
     zk:
-      server-addr: 127.0.0.1:2181
+      server-addr: 172.16.20.9:2181
   config:
     type: file
